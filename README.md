@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2256-minimum-average-difference](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [2256-minimum-average-difference](https://github.com/snehatiwari338578-sys/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Segment Tree
 |  |
 | ------- |
